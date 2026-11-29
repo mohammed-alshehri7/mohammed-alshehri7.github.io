@@ -1175,9 +1175,7 @@ pins.forEach((inp, i) => {
 function openPin() {
   if (editing) return;
   if (STATIC) {
-    $("#githubError").textContent = "";
-    openModal($("#githubModal"));
-    $("#githubToken").focus();
+    location.href = "https://alshehri-cv-admin.crisp-snow-8416.chatgpt.site/";
     return;
   }
   pins.forEach(p => (p.value = "")); $("#pinErr").textContent = "";
