@@ -124,34 +124,27 @@
       "dur": 94
     },
     {
-      "title": "الهدى",
-      "cat": "إعلان",
-      "src": "media/v8.mp4",
-      "poster": "media/uploads/mx23ajppc1ez.jpg",
-      "dur": 59
-    },
-    {
       "title": "تشويقة الطائف",
       "cat": "تشويقة",
       "src": "media/v5.mp4",
       "poster": "media/uploads/mx3jpxral2js.png",
       "dur": 13
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "فيديو",
+      "src": "media/uploads/mx9d5m3fmo0b.mov",
+      "poster": "media/uploads/mx9d60er1q6t.jpg",
+      "dur": 383
     }
   ],
   "reels": [
     {
       "title": "ليالي الترتيل",
       "cat": "ريلز",
-      "src": "media/v7.mp4",
-      "poster": "media/uploads/mx23dvtgxvk8.jpg",
-      "dur": 51
-    },
-    {
-      "title": "صيف ذكر",
-      "cat": "ريلز",
-      "src": "media/v6.mp4",
-      "poster": "media/uploads/mx23eg28jgg9.jpg",
-      "dur": 14
+      "src": "media/uploads/mx9df0iw2uxy.mp4",
+      "poster": "media/uploads/mx9df0iwr4zm.jpg",
+      "dur": 45
     },
     {
       "title": "عبدالرحمن الشلهوب",
@@ -166,6 +159,34 @@
       "src": "media/v9.mp4",
       "poster": "media/uploads/mx3jq6fsw6r6.png",
       "dur": 96
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9df0jlpk4k.mp4",
+      "poster": "media/uploads/mx9df0jq542a.jpg",
+      "dur": 45
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9df0keurr6.mp4",
+      "poster": "media/uploads/mx9df0keeqfp.jpg",
+      "dur": 45
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9di29pcauw.mp4",
+      "poster": "media/uploads/mx9di29v4z74.jpg",
+      "dur": 77
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9difsrw597.mp4",
+      "poster": "media/uploads/mx9dils3mklp.jpg",
+      "dur": 35
     }
   ],
   "photos": [
