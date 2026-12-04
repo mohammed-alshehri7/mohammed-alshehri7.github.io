@@ -147,11 +147,25 @@
       "dur": 45
     },
     {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9df0keurr6.mp4",
+      "poster": "media/uploads/mx9dmp0axkg2.jpg",
+      "dur": 45
+    },
+    {
       "title": "عبدالرحمن الشلهوب",
       "cat": "ريلز",
       "src": "media/abdulrahman-alshalhoub.mp4",
       "poster": "media/uploads/mx26mous1on9.png",
       "dur": 20
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/mx9difsrw597.mp4",
+      "poster": "media/uploads/mx9dils3mklp.jpg",
+      "dur": 35
     },
     {
       "title": "موجز واعد",
@@ -163,30 +177,9 @@
     {
       "title": "عمل جديد",
       "cat": "ريلز",
-      "src": "media/uploads/mx9df0jlpk4k.mp4",
-      "poster": "media/uploads/mx9df0jq542a.jpg",
-      "dur": 45
-    },
-    {
-      "title": "عمل جديد",
-      "cat": "ريلز",
-      "src": "media/uploads/mx9df0keurr6.mp4",
-      "poster": "media/uploads/mx9dmp0axkg2.jpg",
-      "dur": 45
-    },
-    {
-      "title": "عمل جديد",
-      "cat": "ريلز",
       "src": "media/uploads/mx9di29pcauw.mp4",
       "poster": "media/uploads/mx9dmiix0rjq.jpg",
       "dur": 77
-    },
-    {
-      "title": "عمل جديد",
-      "cat": "ريلز",
-      "src": "media/uploads/mx9difsrw597.mp4",
-      "poster": "media/uploads/mx9dils3mklp.jpg",
-      "dur": 35
     }
   ],
   "photos": [
