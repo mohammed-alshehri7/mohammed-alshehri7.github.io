@@ -99,7 +99,7 @@
       "title": "يوم التأسيس",
       "cat": "تغطية سينمائية",
       "src": "media/v3.mp4",
-      "poster": "media/v3.jpg",
+      "poster": "media/uploads/my23db8mgxng.jpg",
       "dur": 139
     },
     {
@@ -180,6 +180,13 @@
       "src": "media/uploads/mx9di29pcauw.mp4",
       "poster": "media/uploads/mx9dmiix0rjq.jpg",
       "dur": 77
+    },
+    {
+      "title": "عمل جديد",
+      "cat": "ريلز",
+      "src": "media/uploads/my235pafok0u.mp4",
+      "poster": "media/uploads/my236chlctk5.jpg",
+      "dur": 26
     }
   ],
   "photos": [
@@ -256,14 +263,6 @@
       "s": 1
     },
     {
-      "title": "قهوة الصباح",
-      "cat": "منتجات",
-      "src": "media/p10.jpg",
-      "thumb": "media/p10-s.jpg",
-      "o": "v",
-      "s": 1
-    },
-    {
       "title": "ألوان الريش",
       "cat": "طبيعة",
       "src": "media/p11.jpg",
@@ -276,6 +275,14 @@
       "cat": "أماكن",
       "src": "media/p12.jpg",
       "thumb": "media/p12-s.jpg",
+      "o": "v",
+      "s": 1
+    },
+    {
+      "title": "صورة جديدة",
+      "cat": "تصنيف",
+      "src": "media/uploads/my22xo03mbw5.jpg",
+      "thumb": "media/uploads/my22xo0pidar.jpg",
       "o": "v",
       "s": 1
     }
